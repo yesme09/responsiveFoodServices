@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Food Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./index.css">
+
+
+</head>
+
+<body>
+    <!-- sidebar -->
+    <div class="sidebar">
+        <!--logo  -->
+        <h1 class="logo">FoodTime</h1>
+        <!-- List of menu -->
+        <div class="sidebar-menus">
+            <a href="#"><ion-icon name="storefront-outline"></ion-icon>Home</a>
+            <a href="#"><ion-icon name="receipt-outline"></ion-icon>bills</a>
+            <a href="#"><ion-icon name="wallet-outline"></ion-icon>Wallet</a>
+            <a href="#"><ion-icon name="notifications-outline"></ion-icon>Notifications</a>
+            <a href="#"><ion-icon name="chatbubbles"></ion-icon>Contact us</a>
+            <a href="#"><ion-icon name="settings-outline"></ion-icon>Settings </a>
+        </div>
+        <!-- logout -->
+        <div class="sidebar-logout">
+            <a href="#"><ion-icon name="log-out-outline"></ion-icon>Logout</a>
+        </div>
+    </div>
+    <!-- main -->
+    <div class="main">
+        <!-- main-navbar -->
+        <div class="main-navbar">
+            <!-- menu when appear on mobile version -->
+            <ion-icon class="menu-toggle" name="menu-outline"></ion-icon>
+            <!-- search bar -->
+            <div class="search">
+                <input type="text" placeholder="What do you want to eat?">
+                <button class="search-btn">Search</button>
+            </div>
+            <!-- profile icon on left side of navbar-->
+            <div class="profile">
+                <a class="cart" href="#"><ion-icon name="card-outline"></ion-icon> </a>
+                <a class="user" href="#"><ion-icon name="person-outline"></ion-icon> </a>
+
+            </div>
+        </div>
+        <!-- main highlight -->
+        <div class="main-higlight">
+            <!-- title section and arrow -->
+            <div class="main-header">
+                <h2 class="main-title">Reccomendations</h2>
+                <div class="main-arrow">
+                    <ion-icon class="back" name="chevron-back-circle-outline"></ion-icon>
+                    <ion-icon class="forward" name="chevron-forward-circle-outline"></ion-icon>
+
+                </div>
+            </div>
+            <!-- higlight menu -->
+            <div class="highlight-wrapper">
+                <div class="highlight-card">
+                    <img class="highlight-img" src="./images/salad.jpg" alt="">
+                    <div class="highlight-desc">
+                        <h4>Fresh Salad</h4>
+                        <p>$42.99</p>
+                    </div>
+                </div>
+                <div class="highlight-card">
+                    <img class="highlight-img" src="./images/coffee.png" alt="">
+                    <div class="highlight-desc">
+                        <h4>Cafe latte</h4>
+                        <p>$20.00</p>
+                    </div>
+                </div>
+                <div class="highlight-card">
+                    <img class="highlight-img" src="./images/steak.jpg" alt="">
+                    <div class="highlight-desc">
+                        <h4>Premium Steak </h4>
+                        <p>$145.50</p>
+                    </div>
+                </div>
+                <div class="highlight-card">
+                    <img class="highlight-img" src="./images/burger.jpg" alt="">
+                    <div class="highlight-desc">
+                        <h4>Big burger</h4>
+                        <p>$35.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- main menus/ order -->
+        <div class="main-menus">
+            <!-- filter section -->
+            <div class="main-filter">
+                <div>
+                    <h2 class="main-title">Menu <br>Category</h2>
+                    <div class="main-arrow">
+                        <ion-icon class="back-menus" name="chevron-back-circle-outline"></ion-icon>
+                        <ion-icon class="next-menus" name="chevron-forward-circle-outline"></ion-icon>
+
+                    </div>
+                </div>
+                <div class="filter-wrapper">
+                    <div class="filter-card">
+                        <div class="filter-icon">
+                            <ion-icon name="restaurant-outline"></ion-icon>
+                        </div>
+                        <p>All Menus</p>
+                    </div>
+                    <div class="filter-card">
+                        <div class="filter-icon">
+                            <ion-icon name="fast-food-outline"></ion-icon>
+                        </div>
+                        <p>Burger</p>
+                    </div>
+                    <div class="filter-card">
+                        <div class="filter-icon">
+                            <ion-icon name="pizza-outline"></ion-icon>
+                        </div>
+                        <p>Pizza</p>
+                    </div>
+                    <div class="filter-card">
+                        <div class="filter-icon">
+                            <ion-icon name="wine-outline"></ion-icon>
+                        </div>
+                        <p>Wine</p>
+                    </div>
+                    <div class="filter-card">
+                        <div class="filter-icon">
+                            <ion-icon name="ice-cream-outline"></ion-icon>
+                        </div>
+                        <p>Ice Cream</p>
+                    </div>
+                    <div class="filter-card">
+                        <div class="filter-icon">
+                            <ion-icon name="cafe-outline"></ion-icon>
+                        </div>
+                        <p>Coffee</p>
+                    </div>
+                    <div class="filter-card">
+                        <div class="filter-icon">
+                            <ion-icon name="fish-outline"></ion-icon>
+                        </div>
+                        <p>Seafood</p>
+                    </div>
+                    <div class="filter-card">
+                        <div class="filter-icon">
+                            <ion-icon name="nutrition-outline"></ion-icon>
+                        </div>
+                        <p>Healthy</p>
+                    </div>
+                </div>
+            </div>
+            <hr class="divider">
+            <!-- list of food menus -->
+            <div class="main-detail">
+                <h2 class="main-title">Choose order</h2>
+                <div class="detail-wrapper">
+                    <div class="detail-card">
+                        <img class="detail-img" src="./images/shrimpSoup.webp" alt="">
+                        <div class="detail-desc">
+                            <div class="detail-name">
+                                <h4>Shrimp soup</h4>
+                                <p class="detail-sub">Prawn soup, also referred to as shrimp soup, is a soup dish
+                                    prepared using freshwater or saltwater prawns as a primary ingredient.
+                                    de camarones.</p>
+                                <p class="price">$152</p>
+                            </div>
+                            <ion-icon class="detail-favourite" name="bookmark-outline"></ion-icon>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <img class="detail-img" src="./images/pizza.jpg" alt="">
+                        <div class="detail-desc">
+                            <div class="detail-name">
+                                <h4>Pizza</h4>
+                                <p class="detail-sub">Pizza[a] is an Italian dish typically consisting of a flat base of
+                                    leavened wheat-based dough topped with tomato, cheese, and other ingredients, baked
+                                    at a high temperature.</p>
+                                <p class="price">$68</p>
+                            </div>
+                            <ion-icon class="detail-favourite" name="bookmark-outline"></ion-icon>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <img class="detail-img" src="./images/wine.webp" alt="">
+                        <div class="detail-desc">
+                            <div class="detail-name">
+                                <h4>Wine</h4>
+                                <p class="detail-sub">Wine is an alcoholic beverage produced by fermenting grape juice,
+                                    typically utilizing Vitis vinifera grapes, though other fruits can be used. </p>
+                                <p class="price">$15.90</p>
+                            </div>
+                            <ion-icon class="detail-favourite" name="bookmark-outline"></ion-icon>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <img class="detail-img" src="./images/burger.jpg" alt="">
+                        <div class="detail-desc">
+                            <div class="detail-name">
+                                <h4>Beef Burger</h4>
+                                <p class="detail-sub">Wine is an alcoholic beverage produced by fermenting grape juice,
+                                    typically utilizing Vitis vinifera grapes, though other fruits can be used. </p>
+                                <p class="price">$35.90</p>
+                            </div>
+                            <ion-icon class="detail-favourite" name="bookmark-outline"></ion-icon>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <img class="detail-img" src="./images/Latte-recipe.jpg" alt="">
+                        <div class="detail-desc">
+                            <div class="detail-name">
+                                <h4>Cafe Latte</h4>
+                                <p class="detail-sub">A caffè latte is a popular coffee beverage made with a shot of
+                                    espresso and creamy steamed milk, topped with a thin layer of foam. </p>
+                                <p class="price">$20.90</p>
+                            </div>
+                            <ion-icon class="detail-favourite" name="bookmark-outline"></ion-icon>
+                        </div>
+                    </div>
+                    <div class="detail-card">
+                        <img class="detail-img" src="./images/salad.jpg" alt="">
+                        <div class="detail-desc">
+                            <div class="detail-name">
+                                <h4>Fresh Salad</h4>
+                                <p class="detail-sub">A salad is a versatile dish composed of mixed ingredients, often
+                                    raw vegetables, leafy greens, fruits, pasta, or proteins, typically served chilled
+                                    with a dressing.</p>
+                                <p class="price">$42.50</p>
+                            </div>
+                            <ion-icon class="detail-favourite" name="bookmark-outline"></ion-icon>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+
+</body>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</html>
